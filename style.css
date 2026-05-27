@@ -1,0 +1,85 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: blueviolet;
+}
+.main{
+    width: auto;
+    height: 600px;
+}
+h1{
+    color: white;
+    font-size: 60px;
+}
+h1 span{
+    color: rgb(66, 2, 125);
+}
+textarea{
+    width: 736px;
+    height: 300px;
+    background-color: rgb(32, 123, 123);
+    text-align: left;
+    border-radius: 20px;
+    border: none;
+}
+.row{
+    width: 736px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+.row select{
+    width: 360px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(32, 123, 123);
+}
+.row button{
+    width: 360px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(32, 123, 123);
+}
+@media screen and (max-width:600px) {
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 700px;
+    }
+    .main{
+        width: 370px;
+        height: 700px;
+        margin-left: 20px;
+    }
+    .main h1{
+        font-size: x-large;
+    }
+    textarea{
+        width: 330px;
+        height: 200px;
+    }
+    .row{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+    }
+    .row select{
+        width: 150px;
+        height: 30px;
+        position: relative;
+        right: 200px;
+    }
+    .row button{
+        width: 150px;
+        height: 30px;
+        position: relative;
+        right: 200px;
+    }
+}
